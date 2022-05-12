@@ -19,3 +19,5 @@ Players need a limit permission, which limits the pasted blocks of the schematic
 
 - `survivalschematicbrush.limit.<number>` Allows to paste a schematic with a max of this size
 - `survivalschematicbrush.limit.bypass` Allows to paste any schematic size
+
+_Limits will not apply to players with the paste bypass permission_
